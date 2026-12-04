@@ -1,3 +1,3 @@
 ## Hi, I'm Ali Mustafa
 
-A Computer Engineer experienced in C, C++, Python, and Assembly, focused on building optimized software for resource-constrained devices. I work on embedded systems, computer vision, NLP, LLMs, and robotics.
+Computer Engineer experienced in C, C++, Python, and Assembly, focused on building optimized software for resource-constrained devices. I work on computer vision, natural language processing, LLMs, embedded systems, and robotics.
